@@ -1,1 +1,1 @@
-Welcome to the AnimationsEditor wiki!
+# Welcome to the AnimationsEditor wiki!
