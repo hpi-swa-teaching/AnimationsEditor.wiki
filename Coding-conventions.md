@@ -1,6 +1,6 @@
-am Ende jeder Methode kommt kein Punkt    --	Ups, wir haben jetzt ein Punkt.
+* There is a **point** at the end of each method
+* We use **accessors** (getters and setters) to access instance variables instead of direct random access
 
-getter und setter verwenden	
 
 in einem Block "[xxx]" kommt am Ende kein Punkt "[xxx]" statt "[xxx.]"	
 
