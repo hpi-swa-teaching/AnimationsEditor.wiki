@@ -1,7 +1,7 @@
 # Setup guide
 ## System requirements
 
-We officially support only Squeak-5.1 and newer versions of Squeak.
+We officially support only Squeak-5.3 and newer versions of Squeak.
 
 ## Installation Instructions
 
