@@ -10,7 +10,7 @@ A timeline is an interface element on which key frames can be added in later ver
 Currently, a timeline is created for each newly added animation - nothing more happens. 
 
 ### Keyframe
-In later versions of the animation editor, a keyframe will determine a point in time of the animation at which the properties of a morph has certain values. By using different keyframes, an enriched animation can then be presented.
+A keyframe determines a point in time (given in milliseconds) of the animation at which the properties of a morph has certain values. By using different keyframes, an enriched animation can be presented.
 
 ### Property
 A property is a characteristic of a morph that can be adjusted with the Animation Editor.  
