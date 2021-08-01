@@ -1,2 +1,2 @@
 ## Here are the slides of the SWT presentation of the AnimationEditor.
-[presentation_slides.pdf](.documents/Slides_submission.pdf)
+[Click here to download the SWT presentation as a PDF](.documents/SWT Vortrag.pdf)
