@@ -1,0 +1,1 @@
+Small overview to get into using the AnimationsEditor.
