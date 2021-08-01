@@ -1,7 +1,7 @@
 # Welcome to the AnimationsEditor wiki!
 AnimationsEditor is a graphical tool for designing animations based on Animations-Core. Bring your morphs to life using six handpicked animations. Effortlessly create animations in Squeak. Code less and achieve more - with AnimationsEditor.
 
-![Screenshot](https://i.imgur.com/geXYomt.png)
+![Screenshot](https://i.vgy.me/UzR7Pq.png)
 
 
 ## Table of content
