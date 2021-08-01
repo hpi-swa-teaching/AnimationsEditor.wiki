@@ -1,0 +1,1 @@
+See beyond the UI and learn how the AnimationsEditor is built and the code behind it.
