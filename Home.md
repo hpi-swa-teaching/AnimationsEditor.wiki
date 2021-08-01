@@ -6,9 +6,9 @@ AnimationsEditor is a graphical tool for designing animations based on Animation
 
 ## Table of content
 
-1. [Introduction to the AnimationsEditor](https://github.com/hpi-swa-teaching/AnimationsEditor/wiki/1-Introduction)
+- Small overview to get into using the AnimationsEditor.
 
-Small overview to get into using the AnimationsEditor.
+1. [Introduction to the AnimationsEditor](https://github.com/hpi-swa-teaching/AnimationsEditor/wiki/1-Introduction)
 
 1.1. [Setup the AnimationsEditor](https://github.com/hpi-swa-teaching/AnimationsEditor/wiki/1.1-Setup-Guide)
 
@@ -16,11 +16,9 @@ Small overview to get into using the AnimationsEditor.
 
 1.3. [Overview over Technical Terms](https://github.com/hpi-swa-teaching/AnimationsEditor/wiki/1.3-Meaning-of-technical-terms)
 
-
+- See beyond the UI and learn how the AnimationsEditor is built and the code behind it.
 
 2. [In-depth look](https://github.com/hpi-swa-teaching/AnimationsEditor/wiki/2-In-Depth)
-
-See beyond the UI and learn how the AnimationsEditor is built and the code behind it.
 
 2.1. [Architecture of the AnimationsEditor](https://github.com/hpi-swa-teaching/AnimationsEditor/wiki/2.1-Architecture-of-AnimationsEditor)
 
